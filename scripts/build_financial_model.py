@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 import json
+import re
 import subprocess
 import sys
+import zipfile
+from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -48,6 +51,8 @@ def load_inputs() -> dict:
 def excel_export(inputs: dict, base: pd.DataFrame, metrics: pd.DataFrame) -> None:
     path = OUT / "financial_model.xlsx"
     with pd.ExcelWriter(path, engine="openpyxl") as writer:
+        writer.book.properties.created = datetime(2026, 12, 1)
+        writer.book.properties.modified = datetime(2026, 12, 1)
         metrics.to_excel(writer, sheet_name="scenario_metrics", index=False)
         base.to_excel(writer, sheet_name="base_cashflows", index=False)
         pd.read_csv(OUT / "revenue_by_stream.csv").to_excel(writer, sheet_name="revenue", index=False)
@@ -70,6 +75,16 @@ def excel_export(inputs: dict, base: pd.DataFrame, metrics: pd.DataFrame) -> Non
             for column in sheet.columns:
                 letter = get_column_letter(column[0].column)
                 sheet.column_dimensions[letter].width = min(max(len(str(cell.value or "")) for cell in column) + 2, 48)
+    temporary = path.with_suffix(".tmp")
+    with zipfile.ZipFile(path) as source, zipfile.ZipFile(temporary, "w", zipfile.ZIP_DEFLATED) as target:
+        for name in sorted(source.namelist()):
+            info = source.getinfo(name)
+            info.date_time = (1980, 1, 1, 0, 0, 0)
+            data = source.read(name)
+            if name == "docProps/core.xml":
+                data = re.sub(rb"<dcterms:modified[^>]*>[^<]*</dcterms:modified>", b'<dcterms:modified xsi:type="dcterms:W3CDTF">2026-12-01T00:00:00Z</dcterms:modified>', data)
+            target.writestr(info, data)
+    temporary.replace(path)
 
 
 def main() -> None:
@@ -119,7 +134,7 @@ def main() -> None:
     clean = {key: (None if isinstance(value, float) and not np.isfinite(value) else value) for key, value in summary.items()}
     (OUT / "key_metrics.json").write_text(json.dumps(clean, ensure_ascii=False, indent=2), encoding="utf-8")
     excel_export(inputs, base, metrics)
-    assumption_files = list((ROOT / "data" / "assumptions").glob("*.csv"))
+    assumption_files = sorted((ROOT / "data" / "assumptions").glob("*.csv"))
     log = pd.concat([pd.read_csv(path).assign(source_file=path.name) for path in assumption_files], ignore_index=True, sort=False)
     log.to_csv(ROOT / "docs" / "audit" / "assumption_log.csv", index=False)
     print(json.dumps(clean, ensure_ascii=False, indent=2))

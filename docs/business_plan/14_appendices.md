@@ -30,3 +30,10 @@
 - [Календарный план](../implementation/roadmap.csv)
 
 Исходные PDF, сторонние изображения и кадастровые/договорные документы не имитируются. Их получение отслеживается через реестр запросов и Issues.
+
+## Комплект к защите
+
+- [Figma Slides, восемь минут и картографическое приложение](https://www.figma.com/slides/4mngBIhkJZzxMmLeURBx3Z)
+- [Финансовая модель](../../outputs/financial_model.xlsx), [пилот](../../outputs/defense/pilot.csv), [сценарии первой очереди](../../outputs/defense/phase_metrics.csv), [драйверы](../../data/assumptions/first_stage.csv)
+- [Карта доступа](../../outputs/maps/access.png), [карта прибытия](../../outputs/maps/arrival.png). Географические источники: GeoNames 1493197 и 1503726, OurAirports SLY и научная публикация о плато. Карты EPSG:32641, белый фон, русская легенда, истинный север, метрическая линейка и Esri World Shaded Relief. Верстка по требованиям [Алтая](https://github.com/mfthesun/altai-spatial-planning/blob/HEAD/AGENTS.md), [Малой Охты](https://github.com/mfthesun/malaya-okhta-strategy/blob/HEAD/AGENTS.md) и [Пскова](https://github.com/mfthesun/pskov-heritage/blob/HEAD/AGENTS.md). Сборка карт: `python scripts/build_access_map.py` и `python scripts/build_access_map.py --arrival`.
+- [Автономная версия презентации, PDF](../../outputs/defense/Rave-Iz.pdf). Для показа с кликабельной навигацией и заметками докладчика используйте Figma Slides.

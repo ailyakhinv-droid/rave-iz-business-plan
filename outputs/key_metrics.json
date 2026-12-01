@@ -1,8 +1,8 @@
 {
   "scenario": "base",
-  "project_npv": -31002800790.33506,
+  "project_npv": -31002800790.335064,
   "project_irr": null,
-  "equity_npv": -18080879923.244392,
+  "equity_npv": -18080879923.244396,
   "equity_irr": null,
   "project_payback_years": null,
   "project_discounted_payback_years": null,

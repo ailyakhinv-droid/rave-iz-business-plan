@@ -1,0 +1,2 @@
+elevation_min_m,elevation_max_m,elevation_mean_m,slope_mean_deg,slope_p95_deg,slope_max_deg,slope_over_15_share,slope_over_25_share,slope_over_35_share,dem_nan_share,status,crs,source
+0.0,1232.0279541015625,627.5304565429688,15.860838890075684,36.36503982543945,86.63101959228516,0.46722910748290825,0.20914369556394968,0.06420722380045578,0.0,screening_only_not_site_boundary,EPSG:32641,https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N66_00_E065_00_DEM/Copernicus_DSM_COG_10_N66_00_E065_00_DEM.tif

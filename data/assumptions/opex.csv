@@ -1,0 +1,7 @@
+assumption_id,cost_block,driver,value,unit,price_year,source_id,status,note
+OPX-001,asset_operations,revenue_share,0.18,share_of_revenue,2026,drive-econom,unverified,"Энергия/содержание/обслуживание внутри сводной доли; детализация нужна"
+OPX-002,management,revenue_share,0.10,share_of_revenue,2026,drive-econom,unverified,
+OPX-003,marketing,revenue_share,0.10,share_of_revenue,2026,drive-econom,unverified,
+OPX-004,flagship_event_direct,per_event,25000000,RUB_per_event,2026,concept-rave,assumption,"Сцена/звук/свет/артисты/безопасность/логистика"
+OPX-005,regular_event_direct,per_event,5000000,RUB_per_event,2026,concept-rave,assumption,
+OPX-006,insurance_rate,payroll_share,0.30,share_of_payroll,2026,cost-legal,recalculated,"Общий тариф 30%; исходная льгота 7,5% для АЗРФ ошибочна; специальный режим МСП не применен"

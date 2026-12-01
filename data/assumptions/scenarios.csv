@@ -1,0 +1,7 @@
+scenario,demand_multiplier,capex_multiplier,opex_multiplier,delay_years,description
+base,1.0,1.0,1.0,0,"Базовый сценарий"
+demand_down,0.8,1.0,1.0,0,"Спрос минус 20%"
+capex_up,1.0,1.2,1.0,0,"CAPEX плюс 20%"
+launch_delay,1.0,1.0,1.0,1,"Задержка запуска на один год"
+opex_up,1.0,1.0,1.15,0,"OPEX плюс 15%"
+combined,0.8,1.2,1.15,1,"Комбинированный стресс"

@@ -1,0 +1,9 @@
+milestone,evidence_required,owner,dependency,status
+site_boundary,"Кадастровая выписка, границы и права",Правообладатель/Правительство ЯНАО,,unverified
+land_planning,"ГПЗУ, категория и разрешенное использование",Проектировщик/Минстрой ЯНАО,site_boundary,unverified
+engineering_surveys,"Геология, гидрология, лавинная и экологическая оценка",Проектировщик,site_boundary,unverified
+event_safety,"Эвакуация, пожарная/санитарная безопасность, медицина, охрана, шум",Оператор/проектировщик,engineering_surveys,unverified
+utility_conditions,"ТУ на электричество, воду, канализацию, тепло, связь",АНО Полярный Урал/ресурсники,site_boundary,unverified
+concession_appendices,"Платежи, активы, риски, обязательства, передача",Правительство ЯНАО/ИФР-Харп,,unverified
+construction_permits,"Разрешения на строительство по очередям",Застройщик,land_planning;engineering_surveys,unverified
+commissioning,"Разрешение на ввод и эксплуатационные регламенты",Застройщик/оператор,construction_permits;event_safety,unverified

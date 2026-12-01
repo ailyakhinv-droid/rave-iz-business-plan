@@ -1,0 +1,10 @@
+assumption_id,revenue_stream,value,unit,price_year,source_id,status,note
+REV-001,hotel_adr,14000,RUB_per_room_night,2026,drive-econom,unverified,"Исходный ADR"
+REV-002,ski_average_check,4000,RUB_per_participant,2026,concept-rave,assumption,"Требуется сравнение с официальными тарифами"
+REV-003,spa_average_check,4500,RUB_per_participant,2026,concept-rave,assumption,
+REV-004,food_average_check,2500,RUB_per_unique_visitor,2026,concept-rave,assumption,"Весь срок поездки; не двойной счет пакетов"
+REV-005,other_average_check,1000,RUB_per_unique_visitor,2026,concept-rave,assumption,"Этно/ретейл/гиды и прочее"
+REV-006,flagship_ticket,6000,RUB_per_event_visit,2026,concept-rave,assumption,"Средний фактический чек после скидок"
+REV-007,regular_ticket,2500,RUB_per_event_visit,2026,concept-rave,assumption,
+REV-008,sponsorship,60000000,RUB_per_year,2026,concept-rave,assumption,"Без двойного счета билетов"
+REV-009,venue_rent,40000000,RUB_per_year,2026,concept-rave,assumption,"MICE и сторонние операторы"

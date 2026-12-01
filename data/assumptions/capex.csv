@@ -1,0 +1,4 @@
+assumption_id,block,amount_rub,price_year,vat_treatment,source_id,status,note
+CAPX-001,resort_composite,22500000000,2026,unspecified,drive-econom,unverified,"Сводный блок без расшифровки ПИР/СМР/сетей/оборудования/резерва"
+CAPX-002,transport_composite,11000000000,2026,unspecified,drive-econom,unverified,"Сводный блок; источник финансирования требуется"
+CAPX-003,annual_maintenance_capex,150000000,2026,without_vat,concept-rave,assumption,"Текущие капитальные замены; не включать в исходный CAPEX повторно"

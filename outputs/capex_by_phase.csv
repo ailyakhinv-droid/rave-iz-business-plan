@@ -1,0 +1,7 @@
+assumption_id,block,amount_rub,price_year,vat_treatment,source_id,status,note,year,share
+CAPX-001,resort_composite,4500000000.0,2026,unspecified,drive-econom,unverified,Сводный блок без расшифровки ПИР/СМР/сетей/оборудования/резерва,2026,0.2
+CAPX-001,resort_composite,10125000000.0,2026,unspecified,drive-econom,unverified,Сводный блок без расшифровки ПИР/СМР/сетей/оборудования/резерва,2027,0.45
+CAPX-001,resort_composite,7874999999.999999,2026,unspecified,drive-econom,unverified,Сводный блок без расшифровки ПИР/СМР/сетей/оборудования/резерва,2028,0.35
+CAPX-002,transport_composite,2200000000.0,2026,unspecified,drive-econom,unverified,Сводный блок; источник финансирования требуется,2026,0.2
+CAPX-002,transport_composite,4950000000.0,2026,unspecified,drive-econom,unverified,Сводный блок; источник финансирования требуется,2027,0.45
+CAPX-002,transport_composite,3849999999.9999995,2026,unspecified,drive-econom,unverified,Сводный блок; источник финансирования требуется,2028,0.35

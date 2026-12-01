@@ -1,0 +1,24 @@
+name: Запрос доказательства
+description: Недостающий источник или документ для бизнес-плана
+title: "[Evidence]: "
+labels: [evidence]
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Какой документ/данные нужны и почему
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Владелец источника / ответственный
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерий приемки
+      description: Какой файл, URL, параметр и статус появятся в репозитории
+    validations:
+      required: true

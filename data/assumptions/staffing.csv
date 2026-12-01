@@ -1,0 +1,2 @@
+assumption_id,role_group,fte,monthly_salary_rub,months,source_id,status,note
+STF-001,all_staff_composite,500,170000,12,drive-econom,unverified,"Сводное допущение без сменности и структуры; полный год"

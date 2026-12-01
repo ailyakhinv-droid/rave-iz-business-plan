@@ -1,0 +1,19 @@
+{
+  "scenario": "base",
+  "project_npv": -31002800790.33506,
+  "project_irr": null,
+  "equity_npv": -18080879923.244392,
+  "equity_irr": null,
+  "project_payback_years": null,
+  "project_discounted_payback_years": null,
+  "equity_payback_years": null,
+  "min_dscr": -2.8517525925925926,
+  "peak_funding_need": 29091158029.999996,
+  "revenue_rub": 2405630000.0,
+  "stabilized_opex_rub": 2400139400.0,
+  "stabilized_ebitda_rub": 5490600.0,
+  "stabilized_ebitda_margin": 0.0022823958796656177,
+  "annual_unique_visitors": 150000.0,
+  "hotel_arrivals": 39044.57142857143,
+  "weighted_check_rub": 16037.533333333333
+}

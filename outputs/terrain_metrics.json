@@ -1,0 +1,15 @@
+{
+  "elevation_min_m": 0.0,
+  "elevation_max_m": 1232.0279541015625,
+  "elevation_mean_m": 627.5304565429688,
+  "slope_mean_deg": 15.860838890075684,
+  "slope_p95_deg": 36.36503982543945,
+  "slope_max_deg": 86.63101959228516,
+  "slope_over_15_share": 0.46722910748290825,
+  "slope_over_25_share": 0.20914369556394968,
+  "slope_over_35_share": 0.06420722380045578,
+  "dem_nan_share": 0.0,
+  "status": "screening_only_not_site_boundary",
+  "crs": "EPSG:32641",
+  "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N66_00_E065_00_DEM/Copernicus_DSM_COG_10_N66_00_E065_00_DEM.tif"
+}

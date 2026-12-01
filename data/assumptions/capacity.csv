@@ -1,0 +1,9 @@
+assumption_id,asset,value,unit,source_id,status,note
+CAP-001,hotel_rooms,320,rooms,drive-econom,unverified,"320 номеров по МЭР 2024; очереди уточняются"
+CAP-002,ski_trails,20,km,mer-2024,confirmed,"Полная концепция по МЭР 2024, не обязательно первая очередь"
+CAP-003,ski_lifts,7,count,mer-2024,confirmed,"Полная концепция по МЭР 2024"
+CAP-004,hotel_3_star_rooms,150,rooms,gge-lifts,unverified,"Нужна отдельная ссылка ГГЭ 24.04.2026 на отель 3*"
+CAP-005,hotel_3_star_beds,320,persons,gge-lifts,unverified,"Не складывать автоматически с 320 номеров другого документа"
+CAP-006,flagship_event_visits,24000,visits_per_year,concept-rave,assumption,"4×6000 посещений"
+CAP-007,regular_event_visits,18000,visits_per_year,concept-rave,assumption,"12×1500 посещений"
+CAP-008,monthly_visitor_capacity,20000,visits_per_month,concept-rave,assumption,"Сценарный предел, требуется расчет эвакуации/транспорта"

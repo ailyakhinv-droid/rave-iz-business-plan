@@ -1,0 +1,20 @@
+{
+  "annual_unique_visitors": 150000.0,
+  "hotel_arrivals": 39044.57142857143,
+  "day_visitors": 110955.42857142858,
+  "hotel_share": 0.26029714285714284,
+  "revenue_rub": 2405630000.0,
+  "weighted_check_rub": 16037.533333333333,
+  "revenue_by_stream": {
+    "hotel": 1062880000.0,
+    "ski": 360000000.0,
+    "spa": 168750000.0,
+    "food": 375000000.0,
+    "other": 150000000.0,
+    "flagship_events": 144000000.0,
+    "regular_events": 45000000.0,
+    "sponsorship": 60000000,
+    "venue_rent": 40000000
+  },
+  "capacity_shortfall_visits": 0.0
+}

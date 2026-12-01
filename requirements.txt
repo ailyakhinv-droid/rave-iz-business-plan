@@ -1,0 +1,12 @@
+numpy
+numpy-financial
+pandas
+openpyxl
+requests
+pytest
+geopandas
+shapely>=2
+pyproj
+rasterio
+matplotlib
+iduedu==2.2.0

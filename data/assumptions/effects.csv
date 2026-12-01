@@ -1,0 +1,11 @@
+indicator,baseline,target,unit,source_id,status,measurement
+permanent_jobs,0,500,jobs,drive-econom,unverified,"Штатное расписание и доля местных сотрудников"
+annual_unique_visitors,0,150000,persons_per_year,drive-econom,unverified,"Единая система подсчета уникальных гостей"
+event_visits,0,42000,visits_per_year,concept-rave,assumption,"Билетная система без двойного счета"
+local_procurement_share,, ,share,concept-rave,unverified,"Закупки у поставщиков ЯНАО/общая закупка"
+annual_water_use,, ,cubic_meters_per_year,concept-rave,unverified,"Счетчики по оснежению/СПА/гостиницам"
+annual_energy_use,, ,kwh_per_year,concept-rave,unverified,"Счетчики по подъемникам/оснежению/сценам"
+disturbed_area,, ,hectares,concept-rave,unverified,"Геоданные проектной границы"
+restored_area,, ,hectares,concept-rave,unverified,"Ежегодный акт рекультивации"
+waste_diverted_share,, ,share,concept-rave,unverified,"Договоры и акты на переработку"
+noise_compliance,, ,pass_fail,concept-rave,unverified,"Замеры на границе площадки и жилья"

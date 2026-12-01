@@ -1,0 +1,14 @@
+assumption_id,parameter,value,unit,price_year,source_id,status,note
+DEM-001,annual_unique_visitors,150000,persons_per_year,,drive-econom,unverified,"Исходный целевой показатель, требует рыночного подтверждения"
+DEM-002,hotel_rooms,320,rooms,,drive-econom,unverified,"Сценарная проверка исходника; фактические очереди уточняются"
+DEM-003,hotel_occupancy,0.65,share,,drive-econom,assumption,"Стабилизированный год"
+DEM-004,guests_per_room,1.8,persons_per_room,,drive-econom,assumption,
+DEM-005,average_stay,3.5,nights,,drive-econom,assumption,
+DEM-006,ski_participation,0.60,share_of_visitors,,concept-rave,assumption,"Доля покупателей ски-пасса среди уникальных гостей"
+DEM-007,spa_participation,0.25,share_of_visitors,,concept-rave,assumption,
+DEM-008,flagship_events,4,events_per_year,,concept-rave,assumption,"Предлагаемый событийный календарь Рейв-Из"
+DEM-009,flagship_attendance,6000,visits_per_event,,concept-rave,assumption,"Посещения, не обязательно уникальные гости"
+DEM-010,regular_events,12,events_per_year,,concept-rave,assumption,
+DEM-011,regular_attendance,1500,visits_per_event,,concept-rave,assumption,
+DEM-012,seasonality,"0.12|0.10|0.10|0.09|0.06|0.06|0.06|0.06|0.07|0.08|0.10|0.10",share_by_month,,concept-rave,assumption,"Январь—декабрь; сумма 100%"
+DEM-013,monthly_visitor_capacity,20000,visits_per_month,,concept-rave,assumption,"Общий сценарный предел для проверки, не проектный норматив"

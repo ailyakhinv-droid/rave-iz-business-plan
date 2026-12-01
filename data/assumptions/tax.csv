@@ -1,0 +1,4 @@
+assumption_id,parameter,value,unit,source_id,status,note
+TAX-001,profit_tax_rate,0.25,share,concept-rave,assumption,"Проверить льготы и порядок применения"
+TAX-002,nwc_share,0.02,share_of_revenue,concept-rave,assumption,"Чистый оборотный капитал"
+TAX-003,depreciation_years,20,years,concept-rave,assumption,"Линейная модель для налогообложения, уточнить по активам"

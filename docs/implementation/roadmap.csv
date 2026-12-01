@@ -1,0 +1,10 @@
+phase,start,end,owner,dependencies,gate,status
+evidence_and_concept,2026-12,2027-Q1,Команда/СПК,,Утверждены границы и наполнение Рейв-Из,indicative
+surveys_and_demand,2027-Q1,2027-Q3,Проектировщик/оператор,evidence_and_concept,"Лавинная/экологическая оценка, предпродажи, транспортная мощность",indicative
+pilot_events,2027-Q2,2027-Q4,Событийный оператор,evidence_and_concept,"Окупаемость пилота, безопасность, шум",indicative
+design_and_expertise,2027-Q2,2028-Q2,Застройщик/проектировщик,surveys_and_demand,"Положительная экспертиза, смета, ТУ",indicative
+financing_close,2028-Q2,2028-Q3,СПК/кредиторы,design_and_expertise; pilot_events,"Подтвержденные источники и DSCR по CFADS",indicative
+phase_1_construction,2028-Q3,2029-Q4,Застройщик,financing_close,"Ввод базовой инфраструктуры и трансформируемой площадки",indicative
+commissioning,2029-Q4,2030-Q1,Застройщик/оператор,phase_1_construction,"Испытания, обучение, эвакуация, разрешение на ввод",indicative
+ramp_up,2030,2032,Оператор,commissioning,"60%/85%/100% спроса, мониторинг CFADS",assumption
+expansion_decision,2032,2032,СПК/публичная сторона,ramp_up,"Платный спрос, безопасность, DSCR и экология подтверждены",indicative

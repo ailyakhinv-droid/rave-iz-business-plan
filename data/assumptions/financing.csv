@@ -1,0 +1,7 @@
+assumption_id,parameter,value,unit,source_id,status,note
+FIN-001,debt_total,9000000000,RUB,drive-econom,unverified,"Исходный льготный кредит"
+FIN-002,public_grant,11000000000,RUB,concept-rave,assumption,"Условное финансирование транспортного блока, не подтверждено"
+FIN-003,debt_rate,0.03,annual_share,drive-econom,unverified,"Первичные условия не найдены"
+FIN-004,debt_grace,4,years,concept-rave,assumption,"С начала графика, включая строительство"
+FIN-005,debt_tenor,15,years,concept-rave,assumption,"Полный срок включая льготный период"
+FIN-006,discount_rate,0.12,annual_real_share,concept-rave,assumption,"Реальная ставка для сценария, не WACC по рыночным данным"

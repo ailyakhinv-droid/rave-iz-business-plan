@@ -1,0 +1,2 @@
+name,lon1,lat1,lon2,lat2,ref_min,status,note
+harp_plateau,65.80,66.80,65.492833,66.954139,,unverified,"Заполнить эталонное время и точные точки до калибровки"
